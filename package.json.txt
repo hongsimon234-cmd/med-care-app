@@ -1,0 +1,12 @@
+{
+  "name": "sermon-app-server",
+  "version": "1.0.0",
+  "description": "약 복용/병원 방문 기록 서버",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {},
+  "author": "",
+  "license": "ISC"
+}
